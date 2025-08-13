@@ -1,0 +1,37 @@
+@import "styles/colors";
+@import "styles/components/editor";
+@import "styles/components/page";
+@import "styles/components/sidebar";
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.editor-component-selected {
+  border: 1px solid $c-blue;
+}
+
+.container-default {
+  border: 1px dashed $c-red;
+  height: 100%;
+}
+
+.container {
+  height: 50px;
+}
+
+.container-placeholder {
+  border: 1px dashed $c-white;
+  border-radius: 4px;
+  height: 16px;
+  width: 16px;
+}
+
+.placeholder-element {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 1;
+}

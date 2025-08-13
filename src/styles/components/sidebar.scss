@@ -1,0 +1,17 @@
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  background-color: $c-dark-blue;
+
+  &-block {
+    display: flex;
+    gap: 10px;
+    border: 1px solid $c-black;
+    color: $c-white;
+
+    &-element {
+      padding: 10px;
+      flex: 1;
+    }
+  }
+}
